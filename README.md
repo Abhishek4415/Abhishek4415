@@ -1,6 +1,6 @@
 <!-- Paste this into the README.md of your repo named exactly: Abhishek4415/Abhishek4415 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c9a7&height=200&section=header&text=Hi,%20I'm%20Abhishek%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Engineer-in-the-making&descAlignY=58&descSize=18" width="100%" alt="banner"/>
+<img src="banner.svg" width="100%" alt="Abhishek banner"/>
 
 <div align="center">
 
@@ -57,11 +57,11 @@
 
 <div align="center">
 
-[![Project 1](https://github-readme-stats.vercel.app/api/pin/?username=Abhishek4415&repo=REPO-NAME-1&theme=tokyonight&hide_border=true)](https://github.com/Abhishek4415/REPO-NAME-1)
-[![Project 2](https://github-readme-stats.vercel.app/api/pin/?username=Abhishek4415&repo=REPO-NAME-2&theme=tokyonight&hide_border=true)](https://github.com/Abhishek4415/REPO-NAME-2)
+[![Project 1](https://github-readme-stats.vercel.app/api/pin/?username=Abhishek4415&repo=Zebo.AI&theme=tokyonight&hide_border=true)](https://github.com/Abhishek4415/Zebo.AI)
+[![Project 2](https://github-readme-stats.vercel.app/api/pin/?username=Abhishek4415&repo=Campus-Learn-LMS-&theme=tokyonight&hide_border=true)](https://github.com/Abhishek4415/Campus-Learn-LMS-)
 
-[![Project 3](https://github-readme-stats.vercel.app/api/pin/?username=Abhishek4415&repo=REPO-NAME-3&theme=tokyonight&hide_border=true)](https://github.com/Abhishek4415/REPO-NAME-3)
-[![Project 4](https://github-readme-stats.vercel.app/api/pin/?username=Abhishek4415&repo=REPO-NAME-4&theme=tokyonight&hide_border=true)](https://github.com/Abhishek4415/REPO-NAME-4)
+[![Project 3](https://github-readme-stats.vercel.app/api/pin/?username=Abhishek4415&repo=Task-manager-workfloww&theme=tokyonight&hide_border=true)](https://github.com/Abhishek4415/Task-manager-workfloww)
+[![Project 4](https://github-readme-stats.vercel.app/api/pin/?username=Abhishek4415&repo=Enterprise_devops&theme=tokyonight&hide_border=true)](https://github.com/Abhishek4415/Enterprise_devops)
 
 </div>
 
@@ -79,6 +79,5 @@ I'm open to **collaborations, internships, and full-time roles**. Reach me at **
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,50:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="footer"/>
 
 </div>
