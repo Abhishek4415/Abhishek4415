@@ -65,6 +65,40 @@
 
 </div>
 
+
+### 📝 Project Details
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🤖 <a href="https://github.com/Abhishek4415/Zebo.AI">Zebo.AI</a></h4>
+      <p>An AI-powered web application that brings LLM capabilities into a clean, user-friendly interface.</p>
+      <p><b>Highlights:</b> AI chat/assistant features, responsive UI, API integration</p>
+      <p><b>Tech:</b> JavaScript · React · Node.js · LLM APIs</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎓 <a href="https://github.com/Abhishek4415/Campus-Learn-LMS-">Campus-Learn-LMS</a></h4>
+      <p>A Learning Management System for campuses where students access courses and track progress, and instructors manage content.</p>
+      <p><b>Highlights:</b> course management, user roles, dashboard</p>
+      <p><b>Tech:</b> JavaScript · React · Node.js · Database</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>✅ <a href="https://github.com/Abhishek4415/Task-manager-workfloww">Task-manager-workflow</a></h4>
+      <p>A task and workflow manager for planning, assigning and tracking work from "to do" to "done".</p>
+      <p><b>Highlights:</b> task boards, status workflow, type-safe codebase</p>
+      <p><b>Tech:</b> TypeScript · React · Node.js</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚙️ <a href="https://github.com/Abhishek4415/Enterprise_devops">Enterprise_devops</a></h4>
+      <p>An enterprise-style DevOps project showing automated build, test and deployment workflows.</p>
+      <p><b>Highlights:</b> CI/CD pipeline, automation, deployment workflow</p>
+      <p><b>Tech:</b> JavaScript · GitHub Actions · Docker</p>
+    </td>
+  </tr>
+</table>
+
 ## 🎯 Currently Working On
 
 | Focus | Details |
